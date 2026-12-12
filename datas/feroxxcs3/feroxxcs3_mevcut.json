@@ -25,7 +25,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:41.094103Z"
+                "feroxxcs3": "2026-12-12T23:47:36.332577Z"
             },
             "addedAt": "2026-03-26T15:07:57.170103Z"
         },
@@ -52,7 +52,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:41.255999Z"
+                "feroxxcs3": "2026-12-12T23:47:36.582053Z"
             },
             "addedAt": "2026-03-26T15:07:57.170123Z"
         },
@@ -80,7 +80,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:41.460893Z"
+                "feroxxcs3": "2026-12-12T23:47:36.829830Z"
             },
             "addedAt": "2026-03-26T15:07:57.170140Z"
         },
@@ -108,7 +108,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:41.637905Z"
+                "feroxxcs3": "2026-12-12T23:47:37.052774Z"
             },
             "addedAt": "2026-03-26T15:07:57.170158Z"
         },
@@ -137,7 +137,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:41.844978Z"
+                "feroxxcs3": "2026-12-12T23:47:37.266925Z"
             },
             "addedAt": "2026-03-26T15:07:57.170173Z"
         },
@@ -164,7 +164,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:42.008062Z"
+                "feroxxcs3": "2026-12-12T23:47:37.466365Z"
             },
             "addedAt": "2026-03-26T15:07:57.170188Z"
         },
@@ -191,7 +191,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:42.166373Z"
+                "feroxxcs3": "2026-12-12T23:47:37.658591Z"
             },
             "addedAt": "2026-03-26T15:07:57.170202Z"
         },
@@ -218,21 +218,21 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:42.343792Z"
+                "feroxxcs3": "2026-12-12T23:47:38.061964Z"
             },
             "addedAt": "2026-03-26T15:07:57.170216Z"
         },
         {
             "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Dizilla.cs3",
             "status": 1,
-            "version": 99,
+            "version": 100,
             "name": "Dizilla",
             "internalName": "Dizilla",
             "authors": [
                 "keyiflerolsun"
             ],
             "description": "Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
-            "fileSize": 36211,
+            "fileSize": 44448,
             "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
             "language": "tr",
             "tvTypes": [
@@ -240,12 +240,12 @@
             ],
             "iconUrl": "https://dizilla.now/favicon.ico",
             "apiVersion": 1,
-            "fileHash": "sha256-d52666911cce358f5c1278c13262f76911c6585ca76b885739a0ef1d6ba7da06",
+            "fileHash": "sha256-8c6dc593cde0ead736ced3c8c7ae81d980f52d8ad426d50545a6dd46b48652ba",
             "repoCodes": [
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:42.502754Z"
+                "feroxxcs3": "2026-12-12T23:47:38.283551Z"
             },
             "addedAt": "2026-03-26T15:07:57.170230Z"
         },
@@ -272,14 +272,14 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:42.677356Z"
+                "feroxxcs3": "2026-12-12T23:47:38.479710Z"
             },
             "addedAt": "2026-03-26T15:07:57.170244Z"
         },
         {
             "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
             "status": 1,
-            "version": 130,
+            "version": 132,
             "name": "DiziPal",
             "internalName": "DiziPal",
             "authors": [
@@ -287,7 +287,7 @@
                 "muratcesmecioglu"
             ],
             "description": "en yeni dizileri güvenli ve hızlı şekilde sunar.",
-            "fileSize": 39934,
+            "fileSize": 41400,
             "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
             "language": "tr",
             "tvTypes": [
@@ -296,19 +296,19 @@
             ],
             "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
             "apiVersion": 1,
-            "fileHash": "sha256-154e42547b423fb3d29ac927f015ace396810657add77d2c4203a9bedd8de100",
+            "fileHash": "sha256-0ff70749b054fdf40e76bd65fe5859c0cdf18a3ab1f5ed7c92a35c390597ef70",
             "repoCodes": [
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:42.832115Z"
+                "feroxxcs3": "2026-12-12T23:47:38.687077Z"
             },
             "addedAt": "2026-03-26T15:07:57.170258Z"
         },
         {
             "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPalOriginal.cs3",
             "status": 1,
-            "version": 117,
+            "version": 118,
             "name": "DiziPalOriginal",
             "internalName": "DiziPalOriginal",
             "authors": [
@@ -316,7 +316,7 @@
                 "muratcesmecioglu"
             ],
             "description": "en yeni dizileri güvenli ve hızlı şekilde sunar.",
-            "fileSize": 44410,
+            "fileSize": 46784,
             "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
             "language": "tr",
             "tvTypes": [
@@ -325,12 +325,12 @@
             ],
             "iconUrl": "https://chessplyimages.cfd/uploads/site/favicon-32x32.png",
             "apiVersion": 1,
-            "fileHash": "sha256-a0c38e71692f4c8d016816162594c63fd8986b455963df783908a9563a71b8e4",
+            "fileHash": "sha256-faa77d3eb220830710226352ef6d5fdb0d723fa7cd9b7f006fc70c149695d84c",
             "repoCodes": [
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:42.986117Z"
+                "feroxxcs3": "2026-12-12T23:47:38.916361Z"
             },
             "addedAt": "2026-03-26T15:07:57.170272Z"
         },
@@ -358,7 +358,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:43.151340Z"
+                "feroxxcs3": "2026-12-12T23:47:39.145599Z"
             },
             "addedAt": "2026-09-12T13:25:25.852513Z"
         },
@@ -385,7 +385,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:43.312747Z"
+                "feroxxcs3": "2026-12-12T23:47:39.356778Z"
             },
             "addedAt": "2026-03-26T15:07:57.170286Z"
         },
@@ -413,7 +413,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:43.478772Z"
+                "feroxxcs3": "2026-12-12T23:47:39.602083Z"
             },
             "addedAt": "2026-03-26T15:07:57.170315Z"
         },
@@ -440,7 +440,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:43.643355Z"
+                "feroxxcs3": "2026-12-12T23:47:39.807698Z"
             },
             "addedAt": "2026-03-26T15:07:57.170350Z"
         },
@@ -468,7 +468,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:43.810433Z"
+                "feroxxcs3": "2026-12-12T23:47:40.005930Z"
             },
             "addedAt": "2026-03-26T15:07:57.170366Z"
         },
@@ -495,14 +495,14 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:43.971202Z"
+                "feroxxcs3": "2026-12-12T23:47:40.211246Z"
             },
             "addedAt": "2026-03-26T15:07:57.170381Z"
         },
         {
             "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/HDFilmCehennemi.cs3",
             "status": 1,
-            "version": 59,
+            "version": 61,
             "name": "HDFilmCehennemi",
             "internalName": "HDFilmCehennemi",
             "authors": [
@@ -510,7 +510,7 @@
                 "keyiflerolsun"
             ],
             "description": "Türkiye'nin en hızlı hd film izleme sitesi",
-            "fileSize": 142050,
+            "fileSize": 142024,
             "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
             "language": "tr",
             "tvTypes": [
@@ -519,12 +519,12 @@
             ],
             "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
             "apiVersion": 1,
-            "fileHash": "sha256-681ebb4b439f980a8d92195684bd00ba9326e4ba4de82b0860d9435be72ec69f",
+            "fileHash": "sha256-5ed706eea6b1cb2f539fb83f6bb8b136040e947c1177a3ffbc0bb832b4eaf352",
             "repoCodes": [
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:44.157510Z"
+                "feroxxcs3": "2026-12-12T23:47:40.431556Z"
             },
             "addedAt": "2026-03-26T15:07:57.170395Z"
         },
@@ -552,7 +552,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:44.318989Z"
+                "feroxxcs3": "2026-12-12T23:47:40.697654Z"
             },
             "addedAt": "2026-08-27T16:13:07.682607Z"
         },
@@ -582,7 +582,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:44.500147Z"
+                "feroxxcs3": "2026-12-12T23:47:40.896420Z"
             },
             "addedAt": "2026-03-26T15:07:57.170409Z"
         },
@@ -609,7 +609,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:44.655926Z"
+                "feroxxcs3": "2026-12-12T23:47:41.085857Z"
             },
             "addedAt": "2026-03-26T15:07:57.170423Z"
         },
@@ -637,7 +637,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:44.817553Z"
+                "feroxxcs3": "2026-12-12T23:47:41.303628Z"
             },
             "addedAt": "2026-03-26T15:07:57.170450Z"
         },
@@ -664,7 +664,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:45.007304Z"
+                "feroxxcs3": "2026-12-12T23:47:41.497860Z"
             },
             "addedAt": "2026-03-26T15:07:57.170480Z"
         },
@@ -696,21 +696,21 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:45.210985Z"
+                "feroxxcs3": "2026-12-12T23:47:41.736417Z"
             },
             "addedAt": "2026-03-26T15:07:57.170495Z"
         },
         {
             "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/SelcukFlix.cs3",
             "status": 1,
-            "version": 5,
+            "version": 6,
             "name": "SelcukFlix",
             "internalName": "SelcukFlix",
             "authors": [
                 "patr0n"
             ],
             "description": "SelcukFlix eklentisi.",
-            "fileSize": 35262,
+            "fileSize": 54691,
             "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
             "language": "tr",
             "tvTypes": [
@@ -719,12 +719,12 @@
             ],
             "iconUrl": "https://selcukflix.co/assets/favicon/favicon-32x32.png",
             "apiVersion": 1,
-            "fileHash": "sha256-04a3e4a60a6b14b19b3e6a548aa12a83d64515edd031892212b2434b2c836eb2",
+            "fileHash": "sha256-e6dfc007606bdd3aa65089b55665a0e22b092b7f105a344fd2aba031abda594b",
             "repoCodes": [
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:45.400534Z"
+                "feroxxcs3": "2026-12-12T23:47:41.959928Z"
             },
             "addedAt": "2026-09-08T14:59:34.569305Z"
         },
@@ -752,7 +752,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:45.559118Z"
+                "feroxxcs3": "2026-12-12T23:47:42.160871Z"
             },
             "addedAt": "2026-03-26T15:07:57.170509Z"
         },
@@ -780,7 +780,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:45.700742Z"
+                "feroxxcs3": "2026-12-12T23:47:42.365383Z"
             },
             "addedAt": "2026-03-26T15:07:57.170523Z"
         },
@@ -807,7 +807,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:45.864199Z"
+                "feroxxcs3": "2026-12-12T23:47:42.564315Z"
             },
             "addedAt": "2026-03-26T15:07:57.170538Z"
         },
@@ -837,7 +837,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:46.029418Z"
+                "feroxxcs3": "2026-12-12T23:47:42.761674Z"
             },
             "addedAt": "2026-03-29T21:36:19.071407Z"
         },
@@ -864,7 +864,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:46.200838Z"
+                "feroxxcs3": "2026-12-12T23:47:42.971099Z"
             },
             "addedAt": "2026-03-26T15:07:57.170566Z"
         },
@@ -892,7 +892,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:46.366936Z"
+                "feroxxcs3": "2026-12-12T23:47:43.166489Z"
             },
             "addedAt": "2026-03-26T15:07:57.170581Z"
         },
@@ -919,7 +919,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:46.551603Z"
+                "feroxxcs3": "2026-12-12T23:47:43.360936Z"
             },
             "addedAt": "2026-03-26T15:07:57.170596Z"
         },
@@ -946,7 +946,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:46.716036Z"
+                "feroxxcs3": "2026-12-12T23:47:43.549817Z"
             },
             "addedAt": "2026-03-26T15:07:57.170610Z"
         },
@@ -974,7 +974,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:46.860262Z"
+                "feroxxcs3": "2026-12-12T23:47:43.799826Z"
             },
             "addedAt": "2026-03-26T15:07:57.170638Z"
         },
@@ -1004,7 +1004,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:47.039856Z"
+                "feroxxcs3": "2026-12-12T23:47:44.020349Z"
             },
             "addedAt": "2026-08-27T16:13:07.682772Z"
         },
@@ -1031,7 +1031,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-12T07:26:47.200571Z"
+                "feroxxcs3": "2026-12-12T23:47:44.226849Z"
             },
             "addedAt": "2026-03-26T15:07:57.170652Z"
         }
