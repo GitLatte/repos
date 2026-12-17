@@ -25,7 +25,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:52.398565Z"
+                "feroxxcs3": "2026-12-17T14:04:31.254668Z"
             },
             "addedAt": "2026-03-26T15:07:57.170103Z"
         },
@@ -52,7 +52,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:52.659643Z"
+                "feroxxcs3": "2026-12-17T14:04:31.505436Z"
             },
             "addedAt": "2026-03-26T15:07:57.170123Z"
         },
@@ -80,7 +80,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:52.860622Z"
+                "feroxxcs3": "2026-12-17T14:04:31.750169Z"
             },
             "addedAt": "2026-03-26T15:07:57.170140Z"
         },
@@ -108,7 +108,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:53.106516Z"
+                "feroxxcs3": "2026-12-17T14:04:32.021746Z"
             },
             "addedAt": "2026-03-26T15:07:57.170158Z"
         },
@@ -137,7 +137,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:53.294668Z"
+                "feroxxcs3": "2026-12-17T14:04:32.248385Z"
             },
             "addedAt": "2026-03-26T15:07:57.170173Z"
         },
@@ -164,7 +164,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:53.476099Z"
+                "feroxxcs3": "2026-12-17T14:04:32.510112Z"
             },
             "addedAt": "2026-03-26T15:07:57.170188Z"
         },
@@ -191,7 +191,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:53.729808Z"
+                "feroxxcs3": "2026-12-17T14:04:32.738889Z"
             },
             "addedAt": "2026-03-26T15:07:57.170202Z"
         },
@@ -218,7 +218,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:54.016495Z"
+                "feroxxcs3": "2026-12-17T14:04:33.019265Z"
             },
             "addedAt": "2026-03-26T15:07:57.170216Z"
         },
@@ -245,7 +245,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:54.233376Z"
+                "feroxxcs3": "2026-12-17T14:04:33.296047Z"
             },
             "addedAt": "2026-03-26T15:07:57.170230Z"
         },
@@ -272,14 +272,14 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:54.409849Z"
+                "feroxxcs3": "2026-12-17T14:04:33.602409Z"
             },
             "addedAt": "2026-03-26T15:07:57.170244Z"
         },
         {
             "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
             "status": 1,
-            "version": 133,
+            "version": 134,
             "name": "DiziPal",
             "internalName": "DiziPal",
             "authors": [
@@ -287,7 +287,7 @@
                 "muratcesmecioglu"
             ],
             "description": "en yeni dizileri güvenli ve hızlı şekilde sunar.",
-            "fileSize": 41397,
+            "fileSize": 41400,
             "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
             "language": "tr",
             "tvTypes": [
@@ -296,12 +296,12 @@
             ],
             "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
             "apiVersion": 1,
-            "fileHash": "sha256-1281aaa5547334a94ecfc80010b7e023ddacddc74191b4d82f8e8e9d4ee0e75b",
+            "fileHash": "sha256-989af865a6569005b90f75fc55885d836635d3384130dcb0ee15dc6c4a31ed4f",
             "repoCodes": [
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:54.624373Z"
+                "feroxxcs3": "2026-12-17T14:04:33.894564Z"
             },
             "addedAt": "2026-03-26T15:07:57.170258Z"
         },
@@ -330,7 +330,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:54.913183Z"
+                "feroxxcs3": "2026-12-17T14:04:34.154743Z"
             },
             "addedAt": "2026-03-26T15:07:57.170272Z"
         },
@@ -358,7 +358,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:55.110758Z"
+                "feroxxcs3": "2026-12-17T14:04:34.425763Z"
             },
             "addedAt": "2026-09-12T13:25:25.852513Z"
         },
@@ -385,7 +385,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:55.361324Z"
+                "feroxxcs3": "2026-12-17T14:04:34.688825Z"
             },
             "addedAt": "2026-03-26T15:07:57.170286Z"
         },
@@ -413,7 +413,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:55.563070Z"
+                "feroxxcs3": "2026-12-17T14:04:34.916894Z"
             },
             "addedAt": "2026-03-26T15:07:57.170315Z"
         },
@@ -440,7 +440,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:55.766939Z"
+                "feroxxcs3": "2026-12-17T14:04:35.189751Z"
             },
             "addedAt": "2026-03-26T15:07:57.170350Z"
         },
@@ -468,7 +468,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:55.940242Z"
+                "feroxxcs3": "2026-12-17T14:04:35.442563Z"
             },
             "addedAt": "2026-03-26T15:07:57.170366Z"
         },
@@ -495,7 +495,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:56.138237Z"
+                "feroxxcs3": "2026-12-17T14:04:35.670597Z"
             },
             "addedAt": "2026-03-26T15:07:57.170381Z"
         },
@@ -524,7 +524,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:56.366941Z"
+                "feroxxcs3": "2026-12-17T14:04:35.920880Z"
             },
             "addedAt": "2026-03-26T15:07:57.170395Z"
         },
@@ -552,7 +552,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:56.582472Z"
+                "feroxxcs3": "2026-12-17T14:04:36.157977Z"
             },
             "addedAt": "2026-08-27T16:13:07.682607Z"
         },
@@ -582,7 +582,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:56.778356Z"
+                "feroxxcs3": "2026-12-17T14:04:36.412418Z"
             },
             "addedAt": "2026-03-26T15:07:57.170409Z"
         },
@@ -609,7 +609,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:56.988393Z"
+                "feroxxcs3": "2026-12-17T14:04:36.673466Z"
             },
             "addedAt": "2026-03-26T15:07:57.170423Z"
         },
@@ -637,7 +637,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:57.176651Z"
+                "feroxxcs3": "2026-12-17T14:04:36.937077Z"
             },
             "addedAt": "2026-03-26T15:07:57.170450Z"
         },
@@ -664,7 +664,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:57.354356Z"
+                "feroxxcs3": "2026-12-17T14:04:37.210375Z"
             },
             "addedAt": "2026-03-26T15:07:57.170480Z"
         },
@@ -696,7 +696,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:57.637362Z"
+                "feroxxcs3": "2026-12-17T14:04:37.476484Z"
             },
             "addedAt": "2026-03-26T15:07:57.170495Z"
         },
@@ -724,7 +724,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:57.847037Z"
+                "feroxxcs3": "2026-12-17T14:04:37.727704Z"
             },
             "addedAt": "2026-09-08T14:59:34.569305Z"
         },
@@ -752,7 +752,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:58.016146Z"
+                "feroxxcs3": "2026-12-17T14:04:38.033234Z"
             },
             "addedAt": "2026-03-26T15:07:57.170509Z"
         },
@@ -780,7 +780,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:58.314878Z"
+                "feroxxcs3": "2026-12-17T14:04:38.290475Z"
             },
             "addedAt": "2026-03-26T15:07:57.170523Z"
         },
@@ -807,7 +807,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:58.558126Z"
+                "feroxxcs3": "2026-12-17T14:04:38.553542Z"
             },
             "addedAt": "2026-03-26T15:07:57.170538Z"
         },
@@ -837,7 +837,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:58.756039Z"
+                "feroxxcs3": "2026-12-17T14:04:38.846093Z"
             },
             "addedAt": "2026-03-29T21:36:19.071407Z"
         },
@@ -864,7 +864,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:59.031744Z"
+                "feroxxcs3": "2026-12-17T14:04:39.128466Z"
             },
             "addedAt": "2026-03-26T15:07:57.170566Z"
         },
@@ -892,7 +892,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:59.213254Z"
+                "feroxxcs3": "2026-12-17T14:04:39.368528Z"
             },
             "addedAt": "2026-03-26T15:07:57.170581Z"
         },
@@ -919,7 +919,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:59.389635Z"
+                "feroxxcs3": "2026-12-17T14:04:39.622703Z"
             },
             "addedAt": "2026-03-26T15:07:57.170596Z"
         },
@@ -946,7 +946,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:59.565864Z"
+                "feroxxcs3": "2026-12-17T14:04:39.874826Z"
             },
             "addedAt": "2026-03-26T15:07:57.170610Z"
         },
@@ -974,7 +974,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:59.751466Z"
+                "feroxxcs3": "2026-12-17T14:04:40.118083Z"
             },
             "addedAt": "2026-03-26T15:07:57.170638Z"
         },
@@ -1004,7 +1004,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:56:59.935533Z"
+                "feroxxcs3": "2026-12-17T14:04:40.425289Z"
             },
             "addedAt": "2026-08-27T16:13:07.682772Z"
         },
@@ -1031,7 +1031,7 @@
                 "feroxxcs3"
             ],
             "repoTimestamps": {
-                "feroxxcs3": "2026-12-17T06:57:00.175369Z"
+                "feroxxcs3": "2026-12-17T14:04:40.689418Z"
             },
             "addedAt": "2026-03-26T15:07:57.170652Z"
         }
